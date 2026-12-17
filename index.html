@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Todo.css">
+  
+  <title>Frontend Mentor | Todo app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body >
+
+  <header>
+
+    <h1>Todo</h1>
+
+    <button id="themeSwitch">
+      <img src="./images/icon-moon.svg" alt="">
+      <img src="./images/icon-sun.svg" alt="">
+    </button>
+  </header>
+
+  <main>
+
+    <form action="">
+
+    <input type="radio" class="form-checkbox" disabled><input class="form-input" type="text" id="todo-input" placeholder="Create a new todo...">
+    </form>
+
+    <section>
+      <ul id="todo-list">
+        <!-- <li class="todo">
+          <input type="checkbox" id="todo-1">
+
+          <label for="todo-1" class="custom-checkbox">
+            <img src="./images/icon-check.svg" alt="">
+          </label>
+
+          <label for="todo-1" class="todo-text">Run for 2hrs</label>
+
+          <button class="delete-btn">
+            <img src="./images/icon-cross.svg" alt="">
+          </button>
+        </li>
+
+
+        <li class="todo">
+          <input type="checkbox" id="todo-2">
+
+          <label for="todo-2" class="custom-checkbox">
+            <img src="./images/icon-check.svg" alt="">
+          </label>
+
+          <label for="todo-2" class="todo-text">Run for 2hrs</label>
+
+          <button class="delete-btn">
+            <img src="./images/icon-cross.svg" alt="">
+          </button>
+        </li> -->
+      </ul>
+
+      <div class="number-left">
+        <p id="item-left">items left</p>
+
+        <p>Clear Completed</p>
+      </div>
+    </section>
+
+    <article class="All">
+      <p>All</p>
+
+      <p>Active</p>
+
+      <p>Completed</p>
+    </article>
+
+    <article class="Drag"><p>Drag and drop to reorder list</p></article>
+
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Osolase</a>.
+  </footer>
+
+  <script src="Todo.js" defer></script>
+  <script src="themeStyle.js" defer></script>
+</body>
+</html>
