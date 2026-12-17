@@ -1,42 +1,4 @@
-// document.addEventListener('DOMContentLoaded', () => {
-//     const taskInput = document.getElementById('task-input');
-//     const addTaskBtn = document.getElementById('add-task-btn');
-//     const taskList = document.getElementById('task-list');
-//     // const iconImage = document.querySelector('.icon-cross');
 
-
-//     const addTask = (event) => {
-//         event.preventDefault();
-//         const taskText = taskInput.value.trim();
-//         if(!taskText) {
-//             return;
-//         }
-
-//         const li = document.createElement('li');
-//         // li.textContent = taskText;
-//         li.innerHTML = `
-//         <input type = "checkbox" class ="checkbox" >
-//         <span>${taskText}</span>
-//         <div class = "task-button">
-//         <button class = "delete-btn"><img.src="images\icon-cross.svg" alt=""></button>
-//         </div>
-//         `;
-
-//         li.querySelector('.delete-btn').addEventListener('click', () => {
-//             li.remove();
-//         });
-        
-//         taskList.appendChild(li);
-//         taskInput.value = '';
-//     }
-
-//     addTaskBtn.addEventListener('click', addTask);
-//     taskInput.addEventListener('keypress', (e) => {
-//         if(e.key === 'Enter') {
-//             addTask(e);
-//         }
-//     })
-// });
 const todoForm = document.querySelector("form");
 const todoInput = document.getElementById("todo-input");
 const todoListUL = document.getElementById("todo-list");
