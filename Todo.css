@@ -8,10 +8,8 @@
     --background-color: hsl(234, 39%, 85%);
     --base-color: hsl(0, 0%, 98%);
     --border-color: hsl(233, 11%, 84%);
-    /* --primary-background-color:  */
     --secondary-text-color: hsl(236, 9%, 61%);
     --text-color: hsl(235, 19%, 35%);
-    /* --accent-color: hsl(220, 98%, 61%); */
 }
 
 .darkMode {
@@ -41,7 +39,6 @@ html .darkMode header {
     background-image: url(./images/bg-mobile-dark.jpg);
     background-repeat: no-repeat;
     background-size: 100%;
-    /* background-position: 0; */
     height: 14rem;
     display: flex;
     flex-direction: column;
@@ -85,7 +82,6 @@ main {
     max-width: 100%; 
     display: flex;
     flex-direction: column;
-    /* justify-content: center; */
     align-items: center;
     gap: 5px;
 }
@@ -116,11 +112,9 @@ form input {
 
 .form-input {
     position: relative;
-    /* left: 1.5rem; */
     border: none;
     border-radius: 8px;
     height: 3rem;
-    /* width: 22.9rem; */
     width: clamp(370px, 50vw, 480px);
     padding-left: 2.8rem;
     outline: none;
@@ -135,12 +129,10 @@ form input {
 section {
     position: relative;
     top: -6.3rem;
-    /* left: 1.5rem; */
     background-color: var(--base-color);
     border-radius: 8px;
     font-weight: 400;
     padding: 10px 5px;
-    /* width: 88%; */
     width: clamp(370px, 50vw, 480px);
 }
 
@@ -191,17 +183,12 @@ section {
 }
 
 label img{
-    /* fill: transparent; */
     mix-blend-mode: overlay;
 }
 
 input[type="checkbox"]:checked ~ .custom-checkbox {
     background: linear-gradient(hsl(192, 100%, 67%), hsl(280, 87%, 65%));
 }
-
-/* input[type="checkbox"]:checked ~ .custom-checkbox label img {
-    fill: hsl(220, 98%, 61%);
-} */
 
 input[type="checkbox"]:checked ~ .todo-text {
     color: hsl(236, 9%, 61%);
@@ -216,7 +203,6 @@ input[type="checkbox"] {
     display: flex;
     align-items: center;
     position: relative;
-    /* left: -1rem; */
     padding: 5px 10px;
 }
 
@@ -244,7 +230,6 @@ input[type="checkbox"] {
     gap: 1.5rem;
     position: relative;
     top: -5rem;
-    /* left: 1.5rem; */
     background-color: var(--base-color);
     border-radius: 8px;
     color: hsl(236, 9%, 61%);
@@ -282,7 +267,6 @@ main {
 
 .form-input {
     position: relative;
-    /* left: 1.5rem; */
     border: none;
     border-radius: 8px;
     height: 3rem;
@@ -294,7 +278,6 @@ main {
 section {
     position: relative;
     top: -6.3rem;
-    /* left: 1.5rem; */
     background-color: var(--base-color);
     border-radius: 8px;
     font-weight: 400;
@@ -364,7 +347,6 @@ main {
 }
 
 .form-input {
-    /* left: 1.5rem; */
     border-radius: 0;
     height: 3.5rem;
     width: 31.7rem;
@@ -378,7 +360,6 @@ section {
     border-radius: 0;
     position: relative;
     top: -5.9rem;
-    /* left: 1.5rem; */
     width: 35%;
 }
 
@@ -402,23 +383,6 @@ section {
 .number-left p:hover {
     color: hsl(236, 33%, 92%);
 }
-
-/* .number-left {
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    position: relative;
-    left: 1.5rem;
-    padding: 5px 20px;
-}
-
-.number-left p {
-    color: hsl(235, 19%, 35%);
-    display: flex;
-    justify-content: space-between;
-    flex-grow: 1;
-    padding: 0 20px 0 10px;
-} */
 
 .All {
     cursor: pointer;
