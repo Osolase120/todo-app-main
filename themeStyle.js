@@ -14,7 +14,6 @@ const disableDarkmode = () => {
 if(darkMode === "active") enableDarkmode()
 
 themeSwitch.addEventListener("click", () => {
-    // darkMode !== "active" ? enableDarkmode() : disableDarkmode()
     darkMode = localStorage.getItem('darkMode')
     if(darkMode !== "active") {
         enableDarkmode()
