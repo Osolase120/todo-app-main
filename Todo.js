@@ -3,6 +3,7 @@ const todoForm = document.querySelector("form");
 const todoInput = document.getElementById("todo-input");
 const todoListUL = document.getElementById("todo-list");
 
+let currentFilter = "all";
 let allTodos = getTodos();
 updateTodoList();
 
@@ -18,6 +19,23 @@ todoInput.addEventListener("focus", () => {
 
 todoInput.addEventListener("blur", () => {
   todoInput.placeholder = "Create a new todo...";
+});
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+        currentFilter = button.dataset.filter;
+
+        filterButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        updateTodoList();
+    });
 });
 
 function addTodo() {
@@ -37,48 +55,63 @@ function addTodo() {
 
 function updateTodoList() {
     todoListUL.innerHTML = "";
-    allTodos.forEach((todo, todoIndex) => {
-        todoItem = createTodoItem(todo, todoIndex);
+
+    let filteredTodos = allTodos;
+
+    if (currentFilter === "active") {
+        filteredTodos = allTodos.filter(todo => !todo.completed);
+    } 
+    else if (currentFilter === "completed") {
+        filteredTodos = allTodos.filter(todo => todo.completed);
+    }
+
+    filteredTodos.forEach(todo => {
+        const todoIndex = allTodos.indexOf(todo);
+        const todoItem = createTodoItem(todo, todoIndex);
         todoListUL.append(todoItem);
     });
 
-     updateTodoCount();
+    updateTodoCount();
 };
 
 function createTodoItem(todo, todoIndex) {
-    const todoId = "todo-"+todoIndex; 
+    const todoId = "todo-" + todoIndex;
     const todoLI = document.createElement("li");
-    const todoText = todo.text
+
     todoLI.className = "todo";
+
     todoLI.innerHTML = `
         <input type="checkbox" id="${todoId}">
 
-          <label for="${todoId}" class="custom-checkbox">
+        <label for="${todoId}" class="custom-checkbox">
             <img src="./images/icon-check.svg" alt="">
-          </label>
+        </label>
 
-          <label for="${todoId}" class="todo-text">
-            ${todoText}
-          </label>
+        <label for="${todoId}" class="todo-text"></label>
 
-          <button class="delete-btn">
+        <button class="delete-btn">
             <img src="./images/icon-cross.svg" alt="">
-          </button>
+        </button>
     `;
 
+    todoLI.querySelector(".todo-text").textContent = todo.text;
+
     const deleteButton = todoLI.querySelector(".delete-btn");
-    deleteButton.addEventListener("click", ()=> {
+
+    deleteButton.addEventListener("click", () => {
         deleteTodoItems(todoIndex);
-    })
+    });
 
     const checkbox = todoLI.querySelector("input");
-    checkbox.addEventListener("change", ()=> {
+
+    checkbox.addEventListener("change", () => {
         allTodos[todoIndex].completed = checkbox.checked;
         saveTodos();
-
         updateTodoCount();
     });
+
     checkbox.checked = todo.completed;
+
     return todoLI;
 };
 
