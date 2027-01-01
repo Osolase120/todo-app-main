@@ -250,7 +250,7 @@ input[type="checkbox"]:focus-visible ~ .custom-checkbox {
     color: hsl(236, 9%, 61%);
     font-weight: 400;
     padding: 1rem 0;
-    width: 88%;
+    width: clamp(370px, 50vw, 480px);
 }
 
 .filter-btn {
@@ -326,7 +326,7 @@ header {
     display: flex;
 }
 
-    .header-class {
+.header-class {
     display: flex;
     flex-direction: row;
     flex-grow: 1;
@@ -415,7 +415,7 @@ section {
     cursor: pointer;
     gap: .9rem;
     position: relative;
-    top: -9.5rem;
+    top: -11.9rem;
     left: -1.4rem;
     background-color: hsla(0, 0%, 98%, 0);
     padding: 1.1rem 0;
